@@ -1,0 +1,5 @@
+Model,RMSE_Hari_Lonjakan_MW,MAE_Hari_Lonjakan_MW,Precision_Alert,Recall_Alert,F1_Alert
+Naive t-1,3029.99,2386.8,0.63,0.624,0.627
+Seasonal Naive t-7,6770.92,5729.03,0.273,0.267,0.27
+XGBoost (Tuned),2467.12,2018.92,0.727,0.634,0.677
+LSTM (Tuned),2390.75,1976.57,0.753,0.634,0.688

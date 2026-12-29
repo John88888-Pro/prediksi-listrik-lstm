@@ -1,0 +1,36 @@
+{
+  "total_daily_rows": 6058,
+  "train_end_idx": 4120,
+  "val_end_idx": 4846,
+  "val_start_date": "2013-04-13",
+  "test_start_date": "2015-04-09",
+  "lstm_features": [
+    "mw_mean",
+    "dow_sin",
+    "dow_cos",
+    "doy_sin",
+    "doy_cos",
+    "is_weekend"
+  ],
+  "tab_features": [
+    "day_of_week",
+    "is_weekend",
+    "month",
+    "day_of_year",
+    "dow_sin",
+    "dow_cos",
+    "doy_sin",
+    "doy_cos",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_std_7",
+    "rolling_mean_30",
+    "rolling_std_30"
+  ]
+}

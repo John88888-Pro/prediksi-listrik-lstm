@@ -1,0 +1,19 @@
+{
+  "best_xgb_params": {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8
+  },
+  "best_xgb_iteration": 353,
+  "best_lstm_cfg": {
+    "Nama": "LSTM-64 (1L)",
+    "units": 64,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "two_layers": false,
+    "lookback": 30,
+    "best_epoch": 66,
+    "total_epoch": 78
+  }
+}

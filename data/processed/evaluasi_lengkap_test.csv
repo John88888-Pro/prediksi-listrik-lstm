@@ -1,0 +1,5 @@
+Model,R2_Test,RMSE_MW,MAE_MW,MAPE_%,Penurunan_RMSE_vs_Naive_%,Target_R2
+Naive t-1,0.7417,2434.97,1838.95,5.89,0.0,BELUM (<0.80)
+Seasonal Naive t-7,0.2195,4233.16,3145.43,9.83,-73.85,BELUM (<0.80)
+XGBoost (Tuned),0.843,1898.58,1473.94,4.73,22.03,LULUS (>=0.80)
+LSTM (Tuned),0.862,1779.9,1335.02,4.24,26.9,LULUS (>=0.80)
